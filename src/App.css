@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#71d3f5;
+}
+
+.container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.weather-card{
+    width:320px;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu{
+    font-size:22px;
+    cursor:pointer;
+}
+
+.header h2{
+    font-size:20px;
+    letter-spacing:2px;
+}
+
+.date{
+    text-align:center;
+    color:gray;
+    font-size:10px;
+    margin-top:10px;
+}
+
+.weather-icon{
+    position:relative;
+    height:180px;
+}
+
+.sun{
+    width:100px;
+    height:100px;
+    background:#ffd633;
+    border-radius:50%;
+    position:absolute;
+    top:25px;
+    left:100px;
+}
+
+.cloud{
+    width:60px;
+    height:30px;
+    background:#e9e9e9;
+    border-radius:30px;
+    position:absolute;
+}
+
+.cloud::before{
+    content:"";
+    width:35px;
+    height:35px;
+    background:#e9e9e9;
+    border-radius:50%;
+    position:absolute;
+    top:-15px;
+    left:12px;
+}
+
+.cloud1{
+    top:55px;
+    left:50px;
+}
+
+.cloud2{
+    top:95px;
+    left:170px;
+}
+
+.temperature{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.temperature h1{
+    font-size:60px;
+    color:#222;
+}
+
+.weather-info h3{
+    font-size:16px;
+    color:#333;
+}
+
+.weather-info p{
+    color:gray;
+    font-size:12px;
+}
+
+hr{
+    margin:20px 0;
+    border:1px solid #eeeeee;
+}
+
+.day{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.yellow-dot{
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#ffd633;
+}
+
+.blue-dots{
+    display:grid;
+    grid-template-columns:repeat(3,6px);
+    gap:4px;
+}
+
+.blue-dots span{
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#71d3f5;
+}
